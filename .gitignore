@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+
+# Channel material and working notes: local only, not part of the public code
+/docs/reel-branches-august.md
+/.claude/
+/docs/game-v1-scope.md

@@ -1,0 +1,147 @@
+{
+  "tileSize": 16,
+  "sheet": "spritesheet-16px.png",
+  "renderHint": "imageSmoothingEnabled = false; nearest-neighbor scaling",
+  "frames": {
+    "idle_0": {
+      "index": 0,
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "idle_1": {
+      "index": 1,
+      "x": 16,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "blink": {
+      "index": 2,
+      "x": 32,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "run_0": {
+      "index": 3,
+      "x": 48,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "run_1": {
+      "index": 4,
+      "x": 64,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "run_2": {
+      "index": 5,
+      "x": 80,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "run_3": {
+      "index": 6,
+      "x": 96,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "jump": {
+      "index": 7,
+      "x": 112,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "fall": {
+      "index": 8,
+      "x": 128,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    "land": {
+      "index": 9,
+      "x": 144,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle_0",
+        "idle_1",
+        "idle_0",
+        "blink"
+      ],
+      "durationsMs": [
+        500,
+        500,
+        500,
+        120
+      ],
+      "loop": true
+    },
+    "run": {
+      "frames": [
+        "run_0",
+        "run_1",
+        "run_2",
+        "run_3"
+      ],
+      "durationsMs": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "loop": true
+    },
+    "jump": {
+      "frames": [
+        "jump"
+      ],
+      "durationsMs": [
+        0
+      ],
+      "loop": false,
+      "note": "solange velocityY < 0"
+    },
+    "fall": {
+      "frames": [
+        "fall"
+      ],
+      "durationsMs": [
+        0
+      ],
+      "loop": false,
+      "note": "solange velocityY > 0"
+    },
+    "land": {
+      "frames": [
+        "land"
+      ],
+      "durationsMs": [
+        110
+      ],
+      "loop": false,
+      "note": "einmalig beim Aufsetzen, dann idle/run"
+    }
+  },
+  "facing": "Frames schauen neutral nach vorn; fuer Laufrichtung horizontal spiegeln (ctx.scale(-1,1))",
+  "palette": {
+    "amber": "#FB923C",
+    "amberDark": "#CA6C26",
+    "offWhite": "#F5F0E8",
+    "muted": "#8F8C84",
+    "ink": "#0F0F0F"
+  }
+}
